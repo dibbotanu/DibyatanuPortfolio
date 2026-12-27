@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Dibyatanu Ghosh</title>
+<meta name="claude:search" content="Personal portfolio of Dibyatanu Ghosh, who works in product marketing, product management and video content. On the home page a folder, camera, briefcase, map, megaphone, notice board and clapperboard circle around a cut-out portrait, and tapping one opens that section. A paper plane writes the name at the top, and a paper sun on a string switches between a light and a dark theme. Cream, red and blue cut-paper look. Also called a portfolio site or resume website.">
+<meta name="description" content="Dibyatanu Ghosh works in product marketing, product management and video content. See case studies, videos and experience.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta property="og:title" content="Dibyatanu Ghosh">
+<meta property="og:description" content="Product marketing, product management and video content. Got a product? I've got you.">
+<meta property="og:type" content="website">
+<link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="style.css">
+<link rel="manifest" href="manifest.json">
+<link rel="apple-touch-icon" href="images/icon-180.png">
+<meta name="theme-color" content="#e9dcbd">
+<script>
+{ /* set the theme before the page is drawn, so it never flashes */
+  const root = document.documentElement;
+  root.classList.add('js');
+  let saved = null;
+  try { saved = localStorage.getItem('theme'); } catch {}
+  root.dataset.theme = saved || root.dataset.theme || (matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
+}
+</script>
+</head>
+<body class="home">
+
+<header id="top">
+  <div class="who">
+    <a class="name" id="name" href="#home"><h1 aria-label="Dibyatanu Ghosh">Dibyatanu Ghosh</h1></a>
+    <button class="say" id="say">say it: <b>Dib-ya-ta-nu</b></button>
+    <p class="job">Product marketing, product management and video content</p>
+    <svg class="flight" id="flight" aria-hidden="true">
+      <mask id="seen" maskUnits="userSpaceOnUse" x="-2000" y="-1000" width="6000" height="3000"><path id="reveal"/></mask>
+      <path id="trail" mask="url(#seen)"/>
+      <g id="plane"><path d="M34 0-26-21-12-1z" fill="#fffdf6"/><path d="M34 0-12-1-26 18z" fill="#e6dcc3"/><path d="M34 0-12-1-14 15-5 6z" fill="#b9ad92"/><path d="M34 0-26-21-12-1-26 18zM34 0-12-1" fill="none" stroke="#1a1512" stroke-width="2.2" stroke-linejoin="round"/></g>
+    </svg>
+  </div>
+  <nav id="nav" aria-label="Sections">
+    <a href="#case-studies">Case studies</a><a href="#videos">Videos</a><a href="#experience">Experience</a><a href="#journey">Journey</a><a href="#product-marketing">Product marketing</a><a href="#product-management">Product management</a><a href="#video-content">Video content</a><a href="#contact">Contact</a>
+  </nav>
+  <a class="btn" id="hi" href="#contact">Contact me</a>
+  <button class="btn line menu" id="menu" aria-expanded="false" aria-controls="nav">Menu</button>
+  <button class="lamp" id="lamp" aria-label="Switch to the dark theme"><svg viewBox="0 0 60 110" aria-hidden="true"><path class="cord" d="M30-20V56"/>
+    <g class="sunny"><path d="m30 46 5 9 9-5 0 10 10 0-5 9 9 5-9 5 5 9-10 0 0 10-9-5-5 9-5-9-9 5 0-10-10 0 5-9-9-5 9-5-5-9 10 0 0-10 9 5z" fill="#fffdf6" stroke="#fffdf6" stroke-width="5" stroke-linejoin="round"/><path d="m30 46 5 9 9-5 0 10 10 0-5 9 9 5-9 5 5 9-10 0 0 10-9-5-5 9-5-9-9 5 0-10-10 0 5-9-9-5 9-5-5-9 10 0 0-10 9 5z" fill="#f3cf5b"/><circle cx="30" cy="74" r="13" fill="#e8a92f"/></g>
+    <g class="moony"><path d="M34 46a28 28 0 1 0 22 41A24 24 0 0 1 34 46z" fill="#fffdf6" stroke="#fffdf6" stroke-width="6" stroke-linejoin="round"/><path d="M34 46a28 28 0 1 0 22 41A24 24 0 0 1 34 46z" fill="#c9d3f5"/><circle cx="21" cy="70" r="4" fill="#a3b0de"/><circle cx="29" cy="87" r="5" fill="#a3b0de"/></g></svg></button>
+</header>
+
+<div class="stage" id="stage">
+  <i class="scrap s1"></i><i class="scrap s2"></i><i class="scrap s3"></i>
+  <div class="sun"><i></i></div>
+  <svg class="track" aria-hidden="true"><path id="track"/></svg>
+  <a class="obj big" href="#product-marketing"><span><img src="images/megaphone.webp" width="385" height="282" alt=""><b>Product Marketing</b></span></a>
+  <a class="obj " href="#videos"><span><img src="images/camera.webp" width="478" height="318" alt=""><b>Videos</b></span></a>
+  <a class="obj " href="#case-studies"><span><img src="images/folder.webp" width="475" height="315" alt=""><b>Case Studies</b></span></a>
+  <a class="obj big" href="#product-management"><span><img src="images/board.webp" width="480" height="361" alt=""><b>Product Management</b></span></a>
+  <a class="obj " href="#journey"><span><img src="images/map.webp" width="548" height="314" alt=""><b>Journey</b></span></a>
+  <a class="obj wide" href="#video-content"><span><img src="images/clapper.webp" width="740" height="295" alt=""><b>Video Content</b></span></a>
+  <a class="obj " href="#experience"><span><img src="images/briefcase.webp" width="466" height="353" alt=""><b>Experience</b></span></a>
+  <div class="me">
+    <span class="pose on" id="p1"><img src="images/pose2.webp" width="1024" height="1366" alt="Dibyatanu looking shocked, then holding a sign that says Got a product? and then smiling: I've got you."></span>
+    <span class="pose" id="p2"><img src="images/pose1.webp" width="1024" height="1366" alt=""><span>Got a product?</span></span>
+    <span class="pose" id="p3"><img src="images/pose3.webp" width="1024" height="1366" alt=""><span class="strip">I’ve got you.</span></span>
+  </div>
+  <button class="hit" id="me" aria-label="Pause or play the animation"></button>
+  <p class="hand tip">Tap anything that flies by.</p>
+  <a class="btn hi2" href="#contact">Contact me</a>
+</div>
+
+<main>
+
+<section id="case-studies">
+  <div class="top"><div><h2 class="cut">Case studies</h2><p class="lead">Who each product was for, what we said, and what I made.</p></div><img src="images/folder.webp" alt=""></div>
+  <article class="paper"><div class="bae"><img src="images/bae.jpg" width="464" height="760" alt="Plan Bae welcome screen: an illustration of a woman with flowers, titled Take yourself out"><div>
+    <h3>Plan Bae</h3><p class="hand">my own product, live now</p>
+    <dl><div><dt>The problem</dt><dd>“Where should we go?” is hard to answer on a small budget. Food, flowers, travel and a film all come out of the same money.</dd></div>
+    <div><dt>Who it’s for</dt><dd>Couples, friend groups, and people taking themselves out.</dd></div>
+    <div><dt>The message</dt><dd>A whole day out, inside your budget, starting from ₹100.</dd></div></dl>
+    <a class="btn go mt" href="https://plan-bae.vercel.app">Open Plan Bae</a></div></div></article>
+  <article class="paper wide"><div class="bae shot"><img src="images/i1.jpg" width="1080" height="608" alt="Dibyatanu and a co-host in Mantle hoodies interviewing a guest at a round table"><div>
+    <h3>Mantle at Devcon 8</h3><p class="hand">Mumbai, November 2026</p>
+    <dl><div><dt>The job</dt><dd>Represent Mantle India on the ground and give the brand a human voice at a crowded event.</dd></div>
+    <div><dt>The idea</dt><dd>Let builders do the talking: two hosts, real conversations with founders.</dd></div>
+    <div><dt>What I made</dt><dd>An interview series with founders and international brands, plus podcasts.</dd></div>
+    <div><dt>What happened</dt><dd>Featured on Mantle’s official X page, with 12K+ views.</dd></div></dl><a class="btn go mt" href="https://x.com/Mantle_Official/status/2120874878370980342">See the post</a></div></div></article>
+  <article class="paper wide"><div class="bae shot flip"><div>
+    <h3>Mochatrade</h3><p class="hand">India Blockchain Week 2026</p>
+    <dl><div><dt>The job</dt><dd>Get attention for a new trading platform at an event full of trading platforms.</dd></div>
+    <div><dt>The idea</dt><dd>Ask people instead of making claims. Their answers become the hook.</dd></div>
+    <div><dt>What I made</dt><dd>Interviews with co-founder Parth Maheshwari and booth visitors, a street-interview video asking people if they’d date someone with zero savings, and market explainers.</dd></div></dl><a class="btn play mt" href="https://x.com/dibNotanu/status/2120916089089798606">Watch the video</a></div>
+    <div class="pair"><img src="images/m2.jpg" width="1080" height="608" alt="Dibyatanu interviewing a visitor in front of the Mochatrade screen"><img src="images/m1.jpg" width="680" height="850" alt="Dibyatanu interviewing Mochatrade co-founder Parth Maheshwari at the booth"></div></div></article>
+  <div class="two">
+    <article class="paper"><div><h3>Veranta Copy</h3><p class="hand">formerly Lumena Labs</p><dl><div><dt>The job</dt><dd>Explain onchain copy trading to people who have never tried it.</dd></div><div><dt>The idea</dt><dd>One small point per video, shown by a person and not a dashboard.</dd></div><div><dt>What I made</dt><dd>A 30-video UGC series, one for each of 30 days, filmed and edited by me.</dd></div></dl></div></article>
+    <article class="paper"><div><h3>CoinDCX</h3><p class="hand">internship with CoinDCX Maxis</p><dl><div><dt>The job</dt><dd>Help everyday users make sense of the app and the protocols on it.</dd></div><div><dt>The idea</dt><dd>Research first. I studied the brand and its protocols before scripting anything.</dd></div><div><dt>What I made</dt><dd>Protocol explainer videos, and roadmaps that helped people find their way around the app.</dd></div></dl></div></article>
+  </div>
+  <div class="next"><a class="btn go" href="#videos">Next: videos</a><a class="btn back line" href="#home">Back to the start</a></div>
+</section>
+
+<section id="videos">
+  <div class="top"><div><h2 class="cut">Videos</h2><p class="lead">Things people stopped scrolling for. Tap one to watch it.</p></div><img src="images/camera.webp" alt=""></div>
+  <div class="fil" id="fil" role="group" aria-label="Filter videos"></div>
+  <div class="vids" id="vids"></div>
+  <div class="next"><a class="btn go" href="#experience">Next: experience</a><a class="btn back line" href="#home">Back to the start</a></div>
+</section>
+
+<section id="experience">
+  <div class="top"><div><h2 class="cut">Experience</h2><p class="lead">Brands, accounts and event floors.</p></div><img src="images/briefcase.webp" alt=""></div>
+  <div class="mic"><div><h3>On the mic</h3><p>Founders, speakers and strangers on the event floor. I ask, they talk, people watch.</p></div>
+  <div class="arrows"><button class="btn arrow back" id="prev" aria-label="Previous photo"></button><button class="btn arrow go" id="next" aria-label="Next photo"></button></div></div>
+  <div class="reel" id="reel" tabindex="0" aria-label="Interview photos"><div>
+    <figure><img src="images/i1.jpg" width="1080" height="608" alt="Laughing with a guest at a round table, with a co-host"><figcaption>Mantle, Mumbai</figcaption></figure>
+    <figure><img src="images/i2.jpg" width="1080" height="608" alt="Interviewing a guest in front of a mural of the Gateway of India"><figcaption>Mantle, Mumbai</figcaption></figure>
+    <figure><img src="images/i5.jpg" width="800" height="800" alt="Interviewing a smiling guest on the event floor"><figcaption>Mantle, Mumbai</figcaption></figure>
+    <figure><img src="images/i3.jpg" width="1080" height="608" alt="Holding the mic to a guest on a white sofa"><figcaption>Mantle, Mumbai</figcaption></figure>
+    <figure><img src="images/i4.jpg" width="1080" height="608" alt="Asking a question during a sofa interview"><figcaption>Mantle, Mumbai</figcaption></figure>
+    <figure><img src="images/m1.jpg" width="680" height="850" alt="Interviewing Parth Maheshwari at the Mochatrade booth"><figcaption>Mochatrade co-founder</figcaption></figure>
+    <figure><img src="images/m3.jpg" width="1080" height="608" alt="Holding a mic while talking to a visitor in front of the Mochatrade screen"><figcaption>Mochatrade, IBW 2026</figcaption></figure>
+    <figure><img src="images/m2.jpg" width="1080" height="608" alt="Interviewing a visitor in front of a wall of stock prices"><figcaption>Mochatrade, IBW 2026</figcaption></figure>
+    <figure><img src="images/i6.jpg" width="680" height="850" alt="Sitting on stools with a conference speaker"><figcaption>Speaker, IBW</figcaption></figure>
+  </div></div>
+  <ol class="tl">
+    <li><p class="hand">Oct to Dec 2026</p><div><h3>Veranta</h3><b>UGC creator, freelance</b><p>Scripted, filmed and edited a 30-video series for its copy trading product.</p></div></li>
+    <li><p class="hand">Nov 2026</p><div><h3>Mantle</h3><b>Host and content creator, Devcon 8</b><p>Represented Mantle India, interviewed founders and recorded podcasts. Featured on Mantle’s official X page.</p></div></li>
+    <li><p class="hand">Jul to Nov 2026</p><div><h3>Mochatrade</h3><b>Campaign videos and interviews</b><p>Made market explainers in the run-up, then a street-interview video at India Blockchain Week 2026. Interviewed co-founder Parth Maheshwari and booth visitors.</p></div></li>
+    <li><p class="hand">Oct to Nov 2026</p><div><h3>Tangem</h3><b>Campaign videos and affiliate marketing</b><p>Made videos for its crypto wallet and promoted it through affiliate marketing.</p></div></li>
+    <li><p class="hand">2026, 6 months</p><div><h3>BLOK Capital</h3><b>Social media marketing</b><p>Ran and grew the company’s X page.</p></div></li>
+    <li><p class="hand">Feb to Apr 2026</p><div><h3>Kulfi</h3><b>Social media manager, intern</b><p>Looked after the brand’s social media.</p></div></li>
+    <li><p class="hand">Internship</p><div><h3>CoinDCX</h3><b>CoinDCX Maxis</b><p>Brand research, protocol explainer videos and user roadmaps.</p></div></li>
+    <li><p class="hand">Community</p><div><h3>Google Developer Groups</h3><b>Community content lead</b><p>Owned the community’s Instagram from idea to post. Wrote the scripts, directed the reels, guided the look and pace of every edit, and grew the account.</p></div></li>
+    <li><p class="hand">2026</p><div><h3>ETHGlobal Mumbai</h3><b>Volunteer, main conference</b><p>Handled main stage duties, along with other technical and non-technical work.</p></div></li>
+    <li><p class="hand">Until May 2027</p><div><h3>B.Tech, Electronics and Telecommunication</h3><p>I’m comfortable talking to the people who build the product, too.</p></div></li>
+  </ol>
+  <div class="next"><a class="btn go" href="#journey">Next: journey</a><a class="btn back line" href="#home">Back to the start</a></div>
+</section>
+
+<section id="journey">
+  <div class="top"><div><h2 class="cut">Journey</h2><p class="lead">Follow the route. You can drag the photos, too.</p></div><img src="images/map.webp" alt=""></div>
+  <div class="road" id="road">
+    <svg aria-hidden="true"><path class="r0"/><path class="r1"/></svg>
+    <img class="walker" id="walker" src="images/mini.webp" width="195" height="220" alt="">
+    <div class="stop"><div class="ticket"><b>2025</b><div><h3>India Blockchain Week</h3><p>On the event floor with a gimbal and a mic.</p></div></div><div class="shots n3"><figure class="pol"><img src="images/polygon.jpg" alt="Waving beside giant IBW letters while holding a camera gimbal"></figure><figure class="pol"><img src="images/j2.jpg" alt="Pointing at a BitGo screen, gimbal in hand"></figure><figure class="pol"><img src="images/ibw.jpg" alt="Holding a bingo card in front of the India Blockchain Week 2025 screen"></figure></div></div>
+    <div class="stop"><div class="ticket"><b>2026</b><div><h3>ETHMumbai</h3><p>Covered the event and cut it into a recap.</p></div></div><div class="shots n3"><figure class="pol"><img src="images/j1.jpg" alt="Thumbs up in front of the ETHMumbai sponsor wall"></figure><figure class="pol"><img src="images/blue.jpg" alt="Smiling in front of the ETHMumbai neon sign"></figure><figure class="pol"><img src="images/stairs.jpg" alt="Selfie on a staircase wearing an ETHMumbai badge"></figure></div></div>
+    <div class="stop"><div class="ticket"><b>2026</b><div><h3>India Blockchain Week</h3><p>Interviewed a co-founder and visitors for Mochatrade.</p></div></div><div class="shots n2"><figure class="pol"><img src="images/j3.jpg" alt="Mirror selfie in a Mochatrade sweatshirt with a creator badge"></figure><figure class="pol"><img src="images/j5.jpg" alt="Mirror selfie at India Blockchain Week 2026 in a black shimmery top with a creator badge"></figure></div></div>
+    <div class="stop"><div class="ticket"><b>2026</b><div><h3>Devcon 8 and ETHGlobal Mumbai</h3><p>Hosted for Mantle, and handled main stage duties as a volunteer.</p></div></div><div class="shots n2"><figure class="pol"><img src="images/j4.jpg" alt="Pointing at a sweatshirt printed with the Heyoo portfolio design"></figure><figure class="pol"><img src="images/j6.jpg" alt="Thumbs up in a Mantle hoodie and green vest, raising a pink drink"></figure></div></div>
+    <div class="stop last"><div class="ticket blue"><b>Next</b><div><h3>Your team?</h3><p>There’s room on the map.</p><a class="btn mt" href="#contact">Contact me</a></div></div><div class="shots n1"><figure class="pol"><img src="images/laptop.jpg" alt="Working on a laptop covered in stickers"></figure></div></div>
+  </div>
+  <div class="crowd-top"><div><h2 class="cut">My people</h2><p class="lead">The best part of every event. Throw them around, or tap one to see it bigger.</p></div>
+  <button class="btn" id="shuffle">Shuffle the pile</button></div>
+  <div class="crowd" id="crowd"></div>
+  <dialog id="big"><img alt=""><button class="btn" autofocus>Close</button></dialog>
+  <div class="next"><a class="btn go" href="#product-marketing">Next: product marketing</a><a class="btn back line" href="#home">Back to the start</a></div>
+</section>
+
+<section id="product-marketing">
+  <div class="top"><div><h2 class="cut">Product marketing</h2><p class="lead">How I take a product from “what is this?” to “oh, I need that.”</p></div><img src="images/megaphone.webp" alt=""></div>
+  <ol class="steps">
+    <li class="paper"><div><h3>1. Understand it first</h3><p class="hand">as I did at CoinDCX</p><p>I studied the brand and its protocols before writing a single script.</p></div></li>
+    <li class="paper"><div><h3>2. Find the one line</h3><p class="hand">as I did for Plan Bae</p><p>Lots of features, one promise: a whole day out, inside your budget.</p></div></li>
+    <li class="paper"><div><h3>3. Pick the right format</h3><p class="hand">as I did for Mochatrade</p><p>Real people answering questions on camera say more than a list of features.</p></div></li>
+    <li class="paper"><div><h3>4. Keep showing up</h3><p class="hand">as I did for Veranta</p><p>Thirty videos over thirty days, each making one clear point.</p></div></li>
+  </ol>
+  <h3 class="sub">What I can take on</h3>
+  <ul class="tags"><li>Positioning</li><li>Messaging</li><li>Product storytelling</li><li>Campaign planning</li><li>Copywriting</li><li>X growth</li><li>Community building</li><li>Event marketing</li></ul>
+  <div class="next"><a class="btn go" href="#product-management">Next: product management</a><a class="btn go line" href="#case-studies">See the case studies</a></div>
+</section>
+
+<section id="product-management">
+  <div class="top"><div><h2 class="cut">Product management</h2><p class="lead">I’m building Plan Bae from scratch. These are some of the decisions behind it.</p></div><img src="images/board.webp" alt=""></div>
+  <ul class="notes">
+    <li><h3>Start with the budget</h3><p>People enter what they can spend, from ₹100 up, and the plan is built around it.</p></li>
+    <li><h3>Not only for couples</h3><p>Solo days and friend meetups are part of the product, not an afterthought.</p></li>
+    <li><h3>Never force a split</h3><p>Splitting the bill is optional, because every pair handles money differently.</p></li>
+    <li><h3>Web app over Play Store</h3><p>It installs from the browser and opens on any phone or laptop.</p></li>
+    <li><h3>Plan by vibe</h3><p>Filters match the mood of the outing, and suggestions come from nearby places.</p></li>
+    <li><h3>Keep it playful</h3><p>A comic look makes planning feel light instead of like a spreadsheet.</p></li>
+  </ul>
+  <h3 class="sub">What I bring to a product team</h3>
+  <ul class="tags"><li>Problem framing</li><li>Feature decisions</li><li>User flows</li><li>Prioritising</li><li>Launch planning</li><li>Talking to engineers</li></ul>
+  <h3 class="sub">Also built with a team</h3>
+  <p class="lead" style="margin-top:8px">A working smart helmet that checks for alcohol and a fastened strap, with its own web dashboard.</p>
+  <div class="next"><a class="btn go" href="https://plan-bae.vercel.app">Open Plan Bae</a><a class="btn go line" href="#video-content">Next: video content</a></div>
+</section>
+
+<section id="video-content">
+  <div class="top"><div><h2 class="cut">Video content</h2><p class="lead">I write it, host it, film it and edit it.</p></div><img src="images/clapper.webp" alt=""></div>
+  <ul class="film">
+    <li><h3>UGC</h3><p>Products shown by a real person, made for the feed.</p></li>
+    <li><h3>Explainers</h3><p>Complicated products in plain English.</p></li>
+    <li><h3>Interviews</h3><p>Founders, builders and strangers on the street.</p></li>
+    <li><h3>Event films</h3><p>Intros and recaps, cut fast.</p></li>
+  </ul>
+  <h3 class="sub">What I do on a video</h3>
+  <ul class="tags"><li>Hooks</li><li>Scripting</li><li>On-camera hosting</li><li>Filming</li><li>Editing</li><li>Motion graphics</li></ul>
+  <div class="next"><a class="btn play" href="#videos">Watch the videos</a><a class="btn line" href="#contact">Contact me</a></div>
+</section>
+
+<section id="contact">
+  <div class="board">
+    <div class="flyer">
+      <i class="pin"></i>
+      <div class="ad">
+        <div>
+          <p class="found">Found: one marketer</p>
+          <h2>Got a product? Let’s talk.</h2>
+          <p>Answers to “Dibyatanu”. Good with launches, scripts and strangers holding microphones. Last seen at an event near you.</p>
+          <p class="tear">Tear one off</p>
+        </div>
+        <div class="mug"><img src="images/pose2.webp" width="1024" height="1366" alt="Dibyatanu looking shocked"><img src="images/pose3.webp" width="1024" height="1366" alt=""></div>
+      </div>
+      <div class="tabs" id="tabs">
+        <a href="mailto:dibyatanugh007@gmail.com"><span><b>Email</b>dibyatanugh007@gmail.com</span></a>
+        <a href="https://linkedin.com/in/dibyatanu-ghosh-35390b437"><span><b>LinkedIn</b>Dibyatanu Ghosh</span></a>
+        <a href="https://x.com/dibNotanu"><span><b>X</b>@dibNotanu</span></a>
+        <a href="https://www.instagram.com/oopsdibyatanu/"><span><b>Instagram</b>@oopsdibyatanu</span></a>
+        <a href="https://t.me/Dibyatanu_Ghosh"><span><b>Telegram</b>@Dibyatanu_Ghosh</span></a>
+      </div>
+    </div>
+    <p class="note2" id="copied" role="status">Prefer typing? dibyatanugh007@gmail.com</p>
+    <img class="deco d1" src="images/megaphone.webp" alt=""><img class="deco d2" src="images/clapper.webp" alt="">
+  </div>
+  <div class="next"><a class="btn back line" href="#home">Back to the start</a></div>
+</section>
+
+</main>
+<script src="script.js"></script>
+</body>
+</html>
