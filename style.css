@@ -70,8 +70,8 @@ h1 .gap{width:.3em}
 h1 .back{filter:drop-shadow(3px 5px 0 #0004)}
 h1 .back i{color:#fffdf6;text-shadow:0.115em 0.000em #fffdf6,0.109em 0.036em #fffdf6,0.093em 0.068em #fffdf6,0.068em 0.093em #fffdf6,0.036em 0.109em #fffdf6,0.000em 0.115em #fffdf6,-0.036em 0.109em #fffdf6,-0.068em 0.093em #fffdf6,-0.093em 0.068em #fffdf6,-0.109em 0.036em #fffdf6,-0.115em 0.000em #fffdf6,-0.109em -0.036em #fffdf6,-0.093em -0.068em #fffdf6,-0.068em -0.093em #fffdf6,-0.036em -0.109em #fffdf6,-0.000em -0.115em #fffdf6,0.036em -0.109em #fffdf6,0.068em -0.093em #fffdf6,0.093em -0.068em #fffdf6,0.109em -0.036em #fffdf6}
 h1 .front{position:absolute;inset:.06em .09em}
-h1 .front i{color:transparent;background:radial-gradient(#00000038 24%,transparent 27%) 0 0/.1em .1em,var(--red);-webkit-background-clip:text;background-clip:text}
-h1 .front .last{background-color:var(--blue)}
+h1 .front i{color:var(--red)}
+h1 .front .last{color:var(--blue)}
 .wait i{opacity:0}
 .say{margin-left:16px;padding:8px 4px;border:0;background:none;color:var(--pen);font:400 22px/1.1 var(--hand);rotate:-4deg;cursor:pointer;white-space:nowrap}
 .say b{font-weight:400;border-bottom:2px dashed}
